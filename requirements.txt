@@ -1,3 +1,4 @@
+
 pandas
 numpy
 matplotlib
@@ -11,3 +12,6 @@ pymysql
 joblib
 jupyter
 imbalanced-learn
+google-genai
+python-dotenv
+reportlab
