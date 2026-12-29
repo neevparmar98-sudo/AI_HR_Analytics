@@ -593,6 +593,14 @@ DATA_PATH = (
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 
+try:
+    if "GEMINI_API_KEY" in st.secrets:
+        GEMINI_API_KEY = str(
+            st.secrets["GEMINI_API_KEY"]
+        ).strip()
+except Exception:
+    pass
+
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 MAX_RETRIES = 3
